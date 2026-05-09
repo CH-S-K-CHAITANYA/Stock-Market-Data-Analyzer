@@ -44,7 +44,7 @@ data/processed/*
 database/*.db
 outputs/
 reports/
-images/
+
 models/
 
 # VS Code
