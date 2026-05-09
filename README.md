@@ -635,19 +635,21 @@ The dashboard enables users to:
 
 ### SaaS Financial Dashboard
 
-<img src="screenshots/dashboard.png" width="90%"/>
+<img src="images/dashboard.png" width="90%"/>
 
 <br/><br/>
 
 ### LSTM Forecast Visualization
 
-<img src="screenshots/lstm_forecast.png" width="90%"/>
+<img src="images/lstm_forecast.png" width="90%"/>
 
 <br/><br/>
 
 ### Automated PDF Risk Report
 
-<img src="screenshots/pdf_report.png" width="90%"/>
+<img src="images/pdf_report.png" width="90%"/>
+<img src="images/pdf_report2.png" width="90%"/>
+<img src="images/pdf_report3.png" width="90%"/>
 
 </div>
 
