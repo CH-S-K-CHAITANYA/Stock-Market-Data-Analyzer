@@ -1,0 +1,75 @@
+# ============================================================
+# Stock Market Data Analyzer — Project Configuration
+# ============================================================
+
+project:
+  name: "Stock Market Data Analyzer"
+  version: "1.0.0"
+  author: "Your Name"
+  description: "End-to-end stock market analysis with AI forecasting"
+
+# --- Stock Universe ---
+stocks:
+  default_tickers:
+    - "AAPL"
+    - "MSFT"
+    - "GOOGL"
+    - "TSLA"
+    - "AMZN"
+  default_start: "2022-01-01"
+  default_end: "2024-12-31"
+  benchmark: "SPY"           # S&P 500 ETF as market benchmark
+
+# --- ETL Pipeline ---
+etl:
+  raw_data_path: "data/raw/"
+  processed_data_path: "data/processed/"
+  database_path: "database/stocks.db"
+  refresh_interval_seconds: 30   # simulated real-time refresh
+
+# --- Moving Averages ---
+moving_averages:
+  short_window: 20
+  long_window: 50
+  extra_window: 200
+
+# --- Risk Parameters ---
+risk:
+  var_confidence: 0.95           # 95% Value at Risk
+  risk_free_rate: 0.05           # 5% annual risk-free rate
+  volatility_window: 21          # rolling volatility window (trading days)
+
+# --- LSTM Predictor ---
+lstm:
+  sequence_length: 60            # days of history fed to LSTM
+  epochs: 20
+  batch_size: 32
+  prediction_days: 30            # forecast horizon
+  train_split: 0.8
+
+# --- Backtesting ---
+backtesting:
+  initial_capital: 100000        # USD
+  commission: 0.001              # 0.1% per trade
+  strategy: "ma_crossover"       # moving average crossover strategy
+
+# --- Sentiment Analysis ---
+sentiment:
+  sample_headlines_path: "data/sample_headlines.json"
+
+# --- Reporting ---
+reporting:
+  output_csv: "reports/analysis_report.csv"
+  output_pdf: "reports/analysis_report.pdf"
+  logo_path: "images/logo.png"
+
+# --- Dashboard ---
+dashboard:
+  theme: "light"
+  port: 8501
+  title: "Stock Market Analyzer"
+
+# --- Logging ---
+logging:
+  log_file: "logs/app.log"
+  level: "INFO"
